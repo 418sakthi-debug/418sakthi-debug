@@ -44,3 +44,15 @@ An interactive three-page Power BI dashboard analysing hospital admissions, bill
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/sakthi-shalom-b5a170375)
+-## 🚀 My Projects
+
+### 1. Hospital Healthcare Analytics Dashboard
+- **Tool:** Power BI
+- **Focus:** Healthcare data analysis and visualization
+- **Skills:** Data Cleaning, Data Analysis, KPI Identification, Dashboard Development
+
+### 2. Upcoming Project
+- More data analytics projects coming soon!
+-
