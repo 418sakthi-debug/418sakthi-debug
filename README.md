@@ -1,16 +1,36 @@
-## Hi there 👋
+Hi, I'm Sakthi Shalom! 👋
 
-<!--
-**418sakthi-debug/418sakthi-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Science Student | Aspiring Data Analyst
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Data Science student at Thiagarajar College of Engineering, interested in Data Analytics, Data Science and turning data into meaningful insights.
+
+🎓 Education
+
+- Integrated M.Sc. Data Science
+- Thiagarajar College of Engineering, Madurai
+
+💻 Technical Skills
+
+- Programming: Python, C, C++
+- Data Analytics: SQL, Excel, Power BI
+- Core Concepts: Statistics, Data Structures
+
+📊 Featured Project
+
+Hospital Healthcare Analytics Dashboard
+
+An interactive three-page Power BI dashboard analysing hospital admissions, billing patterns, medication usage and patient outcomes.
+
+"View Project on GitHub" (https://github.com/418sakthi-debug/Hospital_Healthcare_Analytics)
+
+🎯 Career Interests
+
+- Data Analytics
+- Data Science
+- Business Intelligence
+
+🔗 Connect with Me
+
+- GitHub: https://github.com/418sakthi-debug
