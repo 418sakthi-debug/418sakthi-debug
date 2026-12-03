@@ -56,3 +56,9 @@ An interactive three-page Power BI dashboard analysing hospital admissions, bill
 ### 2. Upcoming Project
 - More data analytics projects coming soon!
 
+### 1. Hospital Healthcare Analytics Dashboard
+- **Tool:** Power BI
+- **Focus:** Healthcare data analysis and visualization
+- **Skills:** Data Cleaning, Data Analysis, KPI Identification, Dashboard Development
+- **Repository:** [View Project on GitHub](https://github.com/418sakthi-debug/Hospital_Healthcare_Analytics)
+-
